@@ -1,4 +1,5 @@
 Welcome to the Player Visibility wiki!  
+
 Below you can find links to pages that help you setup this plugin for Bukkit and Sponge(Forge/Vanilla).
 
 I try to share as much code and feature as possible between both versions if something is different between the two versions there will be two separate sections for both versions. 
