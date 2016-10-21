@@ -6,6 +6,6 @@ I try to share as much code and feature as possible between both versions if som
 * Preparing your server
 * Installing the plugin
 * Configuring the plugin
-* Permissions
-* Commands
+* [Permissions](https://github.com/tomudding/Player-Visibility/wiki/Permissions)
+* [Commands](https://github.com/tomudding/Player-Visibility/wiki/Commands)
 * Using the plugin
